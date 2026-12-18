@@ -1,0 +1,63 @@
+css battle 10 dec
+<div></div>
+<div class="samet"></div>
+<div class="kutu"></div>
+<div class="kutu2"></div>
+<style>
+  *{
+    margin:0;
+    padding:0;
+    box-sizing:0;
+  }
+  body{
+    height:100vh;
+    background:#FADE8B;
+    display:flex;
+    justify-content:center;
+    align-content:center;
+    position:relative;
+  }
+  div {
+    width: 30px;
+    height: 120px;
+    background: #469DBA;
+    position:absolute;
+    top:0;
+    left:220;
+    
+  }
+  .kutu{
+    width:100px;
+    height:50px;
+    position:absolute;
+    top:40;
+    left:90;
+    border-radius:100px 100px 0 0;
+    border: 30px solid #469DBA;
+    border-bottom: 0;
+    background: transparent;
+    
+  }
+  .kutu2{
+    width:100px;
+    height:50px;
+    position:absolute;
+    top:180;
+    left:150;
+    border-radius:100px 100px 0 0;
+    border: 30px solid #469DBA;
+    border-bottom: 0;
+    background: transparent;
+    transform:rotate(180deg);
+    
+  }
+.samet{
+    width: 30px;
+    height: 120px;
+    background: #469DBA;
+    position:absolute;
+    top:180;
+    left:150;
+}
+  
+</style>

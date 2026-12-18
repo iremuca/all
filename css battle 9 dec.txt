@@ -1,0 +1,73 @@
+css battle 9 dec
+<div>
+  <span></span>
+</div>
+<style>
+  *{
+    margin:0;
+    padding:0;
+    box-sizing:0;
+  }
+  body{
+    height:100vh;
+    background:#62306D;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+  }
+  div {
+    width: 230px;
+    height: 230px;
+    background: #E38F66;
+    position:relative;
+    border-radius:50%;
+  }
+  div::after{
+    content:"";
+    height:30px;
+    width:30px;
+    background:#AA445F;
+    position:absolute;
+    top:50px;
+    left:50px;
+    border-radius:0 0 50px 0;
+    box-shadow:0 100px #AA445F,
+                 100px 100px #AA445F,
+                 100px 0 #AA445F;
+  }
+  div::before{
+    content:"";
+    height:30px;
+    width:30px;
+    background:#F7EC7D;
+    position:absolute;
+    border-radius:0 50px 0 0;
+    top:100px;
+    left:50px;
+    box-shadow:100px 0 #F7EC7D;
+    
+  }
+  span{
+    width:30px;
+    height:30px;
+    background:#F7EC7D;
+    position:absolute;
+    border-radius:0 0 0 50px;
+    top:50px;
+    left:100px;
+    box-shadow:0px 100px #F7EC7D;
+    
+  }
+  span::after{
+    content:"";
+    height:30px;
+    width:30px;
+    background:#AA445F;
+    position:absolute;
+    top:50px;
+    left:0;
+    border-radius:50px 0 0 0;
+    
+  }
+</style>
+

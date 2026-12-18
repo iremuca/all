@@ -1,0 +1,39 @@
+cssbattle 15 dec
+<div></div>
+<style>
+  *{
+    margin:0;
+    padding:0;
+    box-sizing:0;
+  }
+  body{
+    width:100p;
+    height:100p;
+    background:#2F2F2F;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    
+      }
+  
+  div {
+    width: 60px;
+    height: 60px;
+    background: #D9D9D9;
+    border-radius:50px 50px 50px 0;
+    transform:rotate(-45deg);
+    position:relative;
+  }
+  div::after{
+    content:"";
+    width:60px;
+    height:60px;
+    background:#D9D9D9;
+    border-radius:50px 50px 50px 0;
+    transform:rotate(180deg);
+    top:100px;
+    left:100px;
+    box-shadow:200px 200px #D9D9D9;
+    position:absolute;
+  }
+</style>

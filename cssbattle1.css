@@ -1,0 +1,20 @@
+  *{
+    background-color:#F8B140;
+  }
+.birinci {
+    width: 185px;
+    height: 190px;
+    background: #CF6939;
+    padding: 30px;
+    border-radius:1200px;
+    margin-left:72px;
+    margin-top:24px;
+  }
+  .ikinci {
+    background-color:#2F434E;
+    width:150px;
+    height:150px;
+    margin-top:-200px;
+    margin-left:116px;
+    border-radius:300px 0 0 0;
+  }
